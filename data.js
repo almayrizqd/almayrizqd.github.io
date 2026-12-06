@@ -187,7 +187,7 @@ const portfolioData = {
       projects: [
         {
           name: "centraenergioptima.com",
-          image: "assets/images/projects/ceo.png",
+          image: "assets/images/projects/ceo-new.png",
           url: "https://centraenergioptima.com"
         }
       ]
