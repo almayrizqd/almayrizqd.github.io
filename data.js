@@ -229,6 +229,8 @@ const portfolioData = {
     "Vue.js",
     "Nuxt.js",
     "MySQL",
+    "NoSQL",
+    "Sleekdb",
     "PostgreSQL",
     "SQLite",
     "Docker",
