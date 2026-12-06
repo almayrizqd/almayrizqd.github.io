@@ -449,7 +449,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const log = document.getElementById("terminal-log");
     log.innerHTML = `
       <div class="terminal-welcome">
-        Welcome to <span class="prompt-user">daffa@zine-dev</span>! Type <span class="tok-num">help</span>, click any command chip above, or run <span class="tok-var">bg</span> to cycle the portrait backdrop.
+        Welcome to <span class="prompt-user">daffa@dev</span>! Type <span class="tok-num">help</span>, click any command chip above, or run <span class="tok-var">bg</span> to cycle the portrait backdrop.
       </div>
     `;
   }
@@ -542,12 +542,12 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <div class="exp-tags">
               ${item.projects
-                .map(proj =>
-                  proj.url
-                    ? `<a href="${escapeHtml(proj.url)}" target="_blank" rel="noopener noreferrer" class="exp-tag">${escapeHtml(proj.name)} ↗</a>`
-                    : `<span class="exp-tag">${escapeHtml(proj.name)}</span>`
-                )
-                .join("")}
+            .map(proj =>
+              proj.url
+                ? `<a href="${escapeHtml(proj.url)}" target="_blank" rel="noopener noreferrer" class="exp-tag">${escapeHtml(proj.name)} ↗</a>`
+                : `<span class="exp-tag">${escapeHtml(proj.name)}</span>`
+            )
+            .join("")}
             </div>
           </article>
         `;
@@ -630,11 +630,10 @@ document.addEventListener("DOMContentLoaded", () => {
               <div class="project-body">
                 <div class="project-title-row">
                   <h3>${escapeHtml(item.name)}</h3>
-                  ${
-                    isLink
-                      ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="project-arrow" aria-label="Open ${escapeHtml(item.name)}">↗</a>`
-                      : `<span class="project-arrow" aria-hidden="true">✦</span>`
-                  }
+                  ${isLink
+            ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="project-arrow" aria-label="Open ${escapeHtml(item.name)}">↗</a>`
+            : `<span class="project-arrow" aria-hidden="true">✦</span>`
+          }
                 </div>
                 <p class="project-desc">${escapeHtml(item.description)}</p>
               </div>
@@ -690,11 +689,11 @@ document.addEventListener("DOMContentLoaded", () => {
           <div class="toolkit-group-label">${escapeHtml(sec.label)}</div>
           <div class="sticker-wall">
             ${groups[sec.key]
-              .map((tech, i) => {
-                const bg = sec.colors[i % sec.colors.length];
-                return `<span class="tech-sticker" style="background:${bg};">${escapeHtml(tech)}</span>`;
-              })
-              .join("")}
+          .map((tech, i) => {
+            const bg = sec.colors[i % sec.colors.length];
+            return `<span class="tech-sticker" style="background:${bg};">${escapeHtml(tech)}</span>`;
+          })
+          .join("")}
           </div>
         </div>
       `)
@@ -717,11 +716,10 @@ document.addEventListener("DOMContentLoaded", () => {
               <div class="cert-meta" style="color:${accent};">${escapeHtml(item.year)} · ${escapeHtml(item.issuer)}</div>
               <h3>${escapeHtml(item.name)}</h3>
             </div>
-            ${
-              item.url
-                ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="cert-link" style="background:${accent};">${escapeHtml(t("cert-view"))}</a>`
-                : `<span class="cert-link" style="background:${accent};">${escapeHtml(t("cert-certified"))}</span>`
-            }
+            ${item.url
+            ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="cert-link" style="background:${accent};">${escapeHtml(t("cert-view"))}</a>`
+            : `<span class="cert-link" style="background:${accent};">${escapeHtml(t("cert-certified"))}</span>`
+          }
           </article>
         `;
       })
