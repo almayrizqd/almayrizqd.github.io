@@ -1,0 +1,1 @@
+Taruh screenshot/thumbnail project di folder ini dengan nama file berikut:\n- dapur-goba.jpg\n- ppid-kpk.jpg\n- jdih-kpk.jpg\n- kpk-go-id.jpg\n- e-korsup.jpg\n- centra-energi-optima.jpg\n
