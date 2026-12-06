@@ -83,6 +83,23 @@ const portfolioData = {
       technologies: ["HTML", "CSS", "JavaScript"],
       image: "assets/images/projects/portfolio.png",
       url: "https://almayrizqd.github.io"
+    },
+    {
+      name: "NEXUS Career Builder",
+
+      category: {
+        en: "Career Builder Platform",
+        id: "Platform Builder Karier"
+      },
+
+      description: {
+        en: "Desktop & Android application platform for building and managing career content.",
+        id: "Platform aplikasi desktop & Android untuk membangun dan mengelola konten karier."
+      },
+
+      technologies: ["HTML", "CSS", "JavaScript"],
+      image: "assets/images/projects/nexus.png",
+      url: "https://drive.google.com/drive/folders/1Fn-_rLRAHFNpMAxlLlcNHUtdOEK6edfG?usp=sharing"
     }
   ],
 
